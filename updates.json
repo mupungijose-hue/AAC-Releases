@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "version": "0.4.7",
+  "download_url": "https://<scrubbed-url-domain>/mupungijose-hue/AAC-Releases/releases/download/v%7Bv%7D/AAC-v%7Bv%7D.apk",
+  "notes": "AAC 0.4.7: Holy Bible integration, improved navigation, update checker and application improvements.",
+  "sha256": "6cc6d51ad2b87a5a19848d66e50f312ba1d2d4ffd22317f9cc0905a8189bf4f3",
+  "package_name": "org.mupungijose.aac"
+}
