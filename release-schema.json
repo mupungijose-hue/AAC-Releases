@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "version": "0.0.0",
+  "download_url": "https://<scrubbed-url-domain>/mupungijose-hue/AAC-Releases/releases/download/vVERSION/AAC-vVERSION.apk",
+  "notes": "Example only. Do not publish as updates.json until a signed APK is verified.",
+  "sha256": "REPLACE_WITH_VERIFIED_APK_SHA256",
+  "package_name": "org.mupungijose.aac"
+}
