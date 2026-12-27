@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "version": "0.4.14",
-  "download_url": "https://github.com/mupungijose-hue/AAC-Releases/releases/download/v0.4.14/AAC-v0.4.14.apk",
-  "notes": "AAC GBEAAA 0.4.14: Update-management improvements and Android upgrade compatibility fixes.",
-  "sha256": "27d0e19811cdcea712a0b548e64438fa288fd8d7896d2b8742f8ebdc51bbae77",
+  "version": "0.4.16",
+  "download_url": "https://github.com/mupungijose-hue/AAC-Releases/releases/download/v0.4.16/AAC-v0.4.16.apk",
+  "notes": "Corrected the Old Testament book title to Song of Solomon.",
+  "sha256": "1cc24305e1c98334fe9085c190878826bb36b2343d5821bd9b58541f066aa083",
   "package_name": "org.mupungijose.aac"
 }
