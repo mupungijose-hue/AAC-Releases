@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "version": "0.4.8",
-  "download_url": "https://<scrubbed-url-domain>/mupungijose-hue/AAC-Releases/releases/download/v0.4.8/AAC-v0.4.8.apk",
+  "download_url": "https:\/\/github\u002ecom\/mupungijose-hue\/AAC-Releases\/releases\/download\/v0.4.8\/AAC-v0.4.8.apk",
   "notes": "AAC 0.4.8: Release-signed update to verify automatic updates and installation over AAC 0.4.7.",
   "sha256": "6ae96610afc850480a931fc636f6b7a52dcd6730ab810f312e0a1285c110ea6a",
   "package_name": "org.mupungijose.aac"
