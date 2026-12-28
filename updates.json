@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "version": "0.4.16",
-  "download_url": "https://github.com/mupungijose-hue/AAC-Releases/releases/download/v0.4.16/AAC-v0.4.16.apk",
-  "notes": "Corrected the Old Testament book title to Song of Solomon.",
-  "sha256": "1cc24305e1c98334fe9085c190878826bb36b2343d5821bd9b58541f066aa083",
+  "version": "0.4.17",
+  "download_url": "https://github.com/mupungijose-hue/AAC-Releases/releases/download/v0.4.17/AAC-v0.4.17.apk",
+  "notes": "Fixed Song of Solomon chapter loading for all eight chapters.",
+  "sha256": "36afcd3f783fde87d721b9859415b7aa1ac8fc5cc6389ceac060e3d4b55cdf5b",
   "package_name": "org.mupungijose.aac"
 }
